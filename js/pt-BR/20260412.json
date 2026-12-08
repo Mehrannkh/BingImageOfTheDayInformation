@@ -1,0 +1,28 @@
+{
+  "images": [
+    {
+      "startdate": "20260412",
+      "fullstartdate": "202604120300",
+      "enddate": "20260413",
+      "url": "/th?id=OHR.SpaceTrails_PT-BR7404949008_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "urlbase": "/th?id=OHR.SpaceTrails_PT-BR7404949008",
+      "copyright": "Luzes vistas da Estação Espacial Internacional (© NASA)",
+      "copyrightlink": "https://www.bing.com/search?q=Dia+Internacional+do+Voo+Espacial+Humano&form=hpcapt&mkt=pt-br",
+      "title": "Uma vista privilegiada",
+      "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20260412_SpaceTrails%22&FORM=HPQUIZ",
+      "wp": true,
+      "hsh": "0a3a27aa7bbf0a0da70f5bf2f17596f1",
+      "drk": 1,
+      "top": 1,
+      "bot": 1,
+      "hs": []
+    }
+  ],
+  "tooltips": {
+    "loading": "Carregando...",
+    "previous": "Imagem anterior",
+    "next": "Próxima imagem",
+    "walle": "Esta imagem não está disponível para ser baixada como papel de parede.",
+    "walls": "Baixe esta imagem. O uso desta imagem é restrito ao papel de parede."
+  }
+}

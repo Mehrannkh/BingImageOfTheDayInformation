@@ -1,0 +1,28 @@
+{
+  "images": [
+    {
+      "startdate": "20260901",
+      "fullstartdate": "202609010400",
+      "enddate": "20260902",
+      "url": "/th?id=OHR.HorseHairShroom_FR-CA8035285563_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "urlbase": "/th?id=OHR.HorseHairShroom_FR-CA8035285563",
+      "copyright": "Gymnopus androsaceus, Biélorussie (© Máté/Nature Picture Library)",
+      "copyrightlink": "https://www.bing.com/search?q=champignon+Gymnopus+androsaceus&form=hpcapt&filters=HpDate%3a%2220260901_0400%22",
+      "title": "Un monde entier sous nos pieds",
+      "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20260901_HorseHairShroom%22&FORM=HPQUIZ",
+      "wp": true,
+      "hsh": "e2fb0f1ec01cdf689df2c013168bdc49",
+      "drk": 1,
+      "top": 1,
+      "bot": 1,
+      "hs": []
+    }
+  ],
+  "tooltips": {
+    "loading": "Chargement en cours...",
+    "previous": "Image précédente",
+    "next": "Image suivante",
+    "walle": "Cette image n’est pas disponible pour téléchargement en tant que papier peint.",
+    "walls": "Téléchargez cette image. L’utilisation de cette image est réservée à des fins de papier peint uniquement."
+  }
+}

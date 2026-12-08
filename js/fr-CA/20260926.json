@@ -1,0 +1,28 @@
+{
+  "images": [
+    {
+      "startdate": "20260926",
+      "fullstartdate": "202609260400",
+      "enddate": "20260927",
+      "url": "/th?id=OHR.NiagaraOnt_FR-CA4828648207_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "urlbase": "/th?id=OHR.NiagaraOnt_FR-CA4828648207",
+      "copyright": "Les chutes du Fer-à-Cheval illuminées le soir à Niagara Falls, Ontario (© Jianmei Wang/E+/Getty Images)",
+      "copyrightlink": "https://www.bing.com/search?q=chutes+du+Fer-%C3%A0-Cheval&form=hpcapt&filters=HpDate%3a%2220260926_0400%22",
+      "title": "Quand le Niagara brille de mille feux",
+      "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20260926_NiagaraOnt%22&FORM=HPQUIZ",
+      "wp": true,
+      "hsh": "aab2bb3c858d92731ce2ebf859f4a5cc",
+      "drk": 1,
+      "top": 1,
+      "bot": 1,
+      "hs": []
+    }
+  ],
+  "tooltips": {
+    "loading": "Chargement en cours...",
+    "previous": "Image précédente",
+    "next": "Image suivante",
+    "walle": "Cette image n’est pas disponible pour téléchargement en tant que papier peint.",
+    "walls": "Téléchargez cette image. L’utilisation de cette image est réservée à des fins de papier peint uniquement."
+  }
+}

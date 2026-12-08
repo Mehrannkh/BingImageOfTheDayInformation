@@ -1,0 +1,28 @@
+{
+  "images": [
+    {
+      "startdate": "20261001",
+      "fullstartdate": "202610010700",
+      "enddate": "20261002",
+      "url": "/th?id=OHR.OlmstedPoint_ROW5031185741_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "urlbase": "/th?id=OHR.OlmstedPoint_ROW5031185741",
+      "copyright": "Sunset from Olmsted Point, Yosemite National Park, California, United States (© Robb Hirsch/Tandem Stills + Motion)",
+      "copyrightlink": "https://www.bing.com/search?q=Yosemite+National+Park&form=hpcapt",
+      "title": "Info",
+      "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261001_OlmstedPoint%22&FORM=HPQUIZ",
+      "wp": true,
+      "hsh": "dd0a5591be4c40db16b583b88498e004",
+      "drk": 1,
+      "top": 1,
+      "bot": 1,
+      "hs": []
+    }
+  ],
+  "tooltips": {
+    "loading": "로드 중...",
+    "previous": "이전 이미지",
+    "next": "다음 이미지",
+    "walle": "이 이미지는 바탕화면으로 다운로드할 수 없습니다.",
+    "walls": "이미지를 다운로드하세요. 이 이미지는 바탕 화면에만 사용하도록 제한됩니다."
+  }
+}

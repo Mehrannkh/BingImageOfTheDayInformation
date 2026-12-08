@@ -1,0 +1,28 @@
+{
+  "images": [
+    {
+      "startdate": "20260715",
+      "fullstartdate": "202607150400",
+      "enddate": "20260716",
+      "url": "/th?id=OHR.KatahdinWWNM_FR-CA5380582641_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "urlbase": "/th?id=OHR.KatahdinWWNM_FR-CA5380582641",
+      "copyright": "Monument national des bois et des eaux de Katahdin, Maine, États-Unis (© Cavan Images/Offset/Shutterstock)",
+      "copyrightlink": "https://www.bing.com/search?q=Monument+des+bois+et+des+eaux+Katahdin&form=hpcapt&filters=HpDate%3a%2220260715_0400%22",
+      "title": "Le côté sauvage du Maine",
+      "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20260715_KatahdinWWNM%22&FORM=HPQUIZ",
+      "wp": true,
+      "hsh": "f816c2c231a27f47d2690ed917299029",
+      "drk": 1,
+      "top": 1,
+      "bot": 1,
+      "hs": []
+    }
+  ],
+  "tooltips": {
+    "loading": "Chargement en cours...",
+    "previous": "Image précédente",
+    "next": "Image suivante",
+    "walle": "Cette image n’est pas disponible pour téléchargement en tant que papier peint.",
+    "walls": "Téléchargez cette image. L’utilisation de cette image est réservée à des fins de papier peint uniquement."
+  }
+}

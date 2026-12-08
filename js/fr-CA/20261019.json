@@ -1,0 +1,28 @@
+{
+  "images": [
+    {
+      "startdate": "20261019",
+      "fullstartdate": "202610190400",
+      "enddate": "20261020",
+      "url": "/th?id=OHR.VeniceSunrise_FR-CA4290531365_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "urlbase": "/th?id=OHR.VeniceSunrise_FR-CA4290531365",
+      "copyright": "Le Grand Canal à Venise, Italie (© Juan Romero/Cavan Images)",
+      "copyrightlink": "https://www.bing.com/search?q=Grand+Canal+Venise&form=hpcapt&filters=HpDate%3a%2220261019_0400%22",
+      "title": "Des routes qui éclaboussent",
+      "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261019_VeniceSunrise%22&FORM=HPQUIZ",
+      "wp": true,
+      "hsh": "ee4ff98bcd90b893acdedbbe029362fb",
+      "drk": 1,
+      "top": 1,
+      "bot": 1,
+      "hs": []
+    }
+  ],
+  "tooltips": {
+    "loading": "Chargement en cours...",
+    "previous": "Image précédente",
+    "next": "Image suivante",
+    "walle": "Cette image n’est pas disponible pour téléchargement en tant que papier peint.",
+    "walls": "Téléchargez cette image. L’utilisation de cette image est réservée à des fins de papier peint uniquement."
+  }
+}

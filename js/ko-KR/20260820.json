@@ -1,0 +1,28 @@
+{
+  "images": [
+    {
+      "startdate": "20260820",
+      "fullstartdate": "202608200700",
+      "enddate": "20260821",
+      "url": "/th?id=OHR.LynnCanalOrca_ROW8459582696_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "urlbase": "/th?id=OHR.LynnCanalOrca_ROW8459582696",
+      "copyright": "An orca surfaces in Lynn Canal near the Chilkat Mountains, Alaska, United States (© John Hyde/Alamy)",
+      "copyrightlink": "https://www.bing.com/search?q=Orca+animal&form=hpcapt",
+      "title": "Info",
+      "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20260820_LynnCanalOrca%22&FORM=HPQUIZ",
+      "wp": true,
+      "hsh": "7c93a8e47f1646df747df27ccb0e2f56",
+      "drk": 1,
+      "top": 1,
+      "bot": 1,
+      "hs": []
+    }
+  ],
+  "tooltips": {
+    "loading": "로드 중...",
+    "previous": "이전 이미지",
+    "next": "다음 이미지",
+    "walle": "이 이미지는 바탕화면으로 다운로드할 수 없습니다.",
+    "walls": "이미지를 다운로드하세요. 이 이미지는 바탕 화면에만 사용하도록 제한됩니다."
+  }
+}

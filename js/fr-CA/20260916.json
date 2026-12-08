@@ -1,0 +1,28 @@
+{
+  "images": [
+    {
+      "startdate": "20260916",
+      "fullstartdate": "202609160400",
+      "enddate": "20260917",
+      "url": "/th?id=OHR.IcyCubs_FR-CA3759770931_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "urlbase": "/th?id=OHR.IcyCubs_FR-CA3759770931",
+      "copyright": "Oursons polaires à Svalbard, Norvège (© Danny Green/Nature Picture Library)",
+      "copyrightlink": "https://www.bing.com/search?q=ours+polaire&form=hpcapt&filters=HpDate%3a%2220260916_0400%22",
+      "title": "L’Arctique comme terrain de jeux",
+      "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20260916_IcyCubs%22&FORM=HPQUIZ",
+      "wp": true,
+      "hsh": "e757d589c78ef876534ba4d38f49f2f2",
+      "drk": 1,
+      "top": 1,
+      "bot": 1,
+      "hs": []
+    }
+  ],
+  "tooltips": {
+    "loading": "Chargement en cours...",
+    "previous": "Image précédente",
+    "next": "Image suivante",
+    "walle": "Cette image n’est pas disponible pour téléchargement en tant que papier peint.",
+    "walls": "Téléchargez cette image. L’utilisation de cette image est réservée à des fins de papier peint uniquement."
+  }
+}

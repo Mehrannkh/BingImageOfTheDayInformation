@@ -1,0 +1,28 @@
+{
+  "images": [
+    {
+      "startdate": "20260712",
+      "fullstartdate": "202607120400",
+      "enddate": "20260713",
+      "url": "/th?id=OHR.VictoriaBeach_FR-CA4399261354_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "urlbase": "/th?id=OHR.VictoriaBeach_FR-CA4399261354",
+      "copyright": "Vue aérienne des terres et de l'océan, Victoria, Australie (© Nearmap/Getty Images)",
+      "copyrightlink": "https://www.bing.com/search?q=Victoria+Australie&form=hpcapt&filters=HpDate%3a%2220260712_0400%22",
+      "title": "Le pays des rivages mouvants",
+      "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20260712_VictoriaBeach%22&FORM=HPQUIZ",
+      "wp": true,
+      "hsh": "a7b9f92d607b9f159859cfaade91f01e",
+      "drk": 1,
+      "top": 1,
+      "bot": 1,
+      "hs": []
+    }
+  ],
+  "tooltips": {
+    "loading": "Chargement en cours...",
+    "previous": "Image précédente",
+    "next": "Image suivante",
+    "walle": "Cette image n’est pas disponible pour téléchargement en tant que papier peint.",
+    "walls": "Téléchargez cette image. L’utilisation de cette image est réservée à des fins de papier peint uniquement."
+  }
+}

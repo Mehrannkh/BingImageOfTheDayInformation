@@ -1,0 +1,28 @@
+{
+  "images": [
+    {
+      "startdate": "20260801",
+      "fullstartdate": "202608010400",
+      "enddate": "20260802",
+      "url": "/th?id=OHR.HawaiiLava_FR-CA6922990582_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "urlbase": "/th?id=OHR.HawaiiLava_FR-CA6922990582",
+      "copyright": "Une série de coulées de lave se déverse dans l'océan, Grande Île d'Hawaï, États-Unis (© Ken McCurdy/Getty Images)",
+      "copyrightlink": "https://www.bing.com/search?q=Parc+national+des+volcans+d%27Hawa%C3%AF&form=hpcapt&filters=HpDate%3a%2220260801_0400%22",
+      "title": "La puissance du Kīlauea",
+      "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20260801_HawaiiLava%22&FORM=HPQUIZ",
+      "wp": true,
+      "hsh": "1d10c20366526c74cd9443d5f67410ad",
+      "drk": 1,
+      "top": 1,
+      "bot": 1,
+      "hs": []
+    }
+  ],
+  "tooltips": {
+    "loading": "Chargement en cours...",
+    "previous": "Image précédente",
+    "next": "Image suivante",
+    "walle": "Cette image n’est pas disponible pour téléchargement en tant que papier peint.",
+    "walls": "Téléchargez cette image. L’utilisation de cette image est réservée à des fins de papier peint uniquement."
+  }
+}

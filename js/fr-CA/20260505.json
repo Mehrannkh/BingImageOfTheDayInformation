@@ -1,0 +1,28 @@
+{
+  "images": [
+    {
+      "startdate": "20260505",
+      "fullstartdate": "202605050400",
+      "enddate": "20260506",
+      "url": "/th?id=OHR.BullQuebec_FR-CA6260493831_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "urlbase": "/th?id=OHR.BullQuebec_FR-CA6260493831",
+      "copyright": "Orignal dans un sous-bois, Québec (© pchoui/Getty Images)",
+      "copyrightlink": "https://www.bing.com/search?q=orignal+animal&form=hpcapt&filters=HpDate%3a%2220260505_0400%22",
+      "title": "Promenons-nous dans les bois",
+      "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20260505_BullQuebec%22&FORM=HPQUIZ",
+      "wp": true,
+      "hsh": "8d02262307a1a31fb14f7ccfe56872d5",
+      "drk": 1,
+      "top": 1,
+      "bot": 1,
+      "hs": []
+    }
+  ],
+  "tooltips": {
+    "loading": "Chargement en cours...",
+    "previous": "Image précédente",
+    "next": "Image suivante",
+    "walle": "Cette image n’est pas disponible pour téléchargement en tant que papier peint.",
+    "walls": "Téléchargez cette image. L’utilisation de cette image est réservée à des fins de papier peint uniquement."
+  }
+}

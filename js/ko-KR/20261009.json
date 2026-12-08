@@ -1,0 +1,28 @@
+{
+  "images": [
+    {
+      "startdate": "20261009",
+      "fullstartdate": "202610090700",
+      "enddate": "20261010",
+      "url": "/th?id=OHR.IlesSanguinaires_ROW8228238206_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "urlbase": "/th?id=OHR.IlesSanguinaires_ROW8228238206",
+      "copyright": "View of the Sanguinaires Islands from Corsica, France (© Francesco Riccardo Iacomino/Getty Images)",
+      "copyrightlink": "https://www.bing.com/search?q=Sanguinaires+Islands+Corsica&form=hpcapt",
+      "title": "Info",
+      "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261009_IlesSanguinaires%22&FORM=HPQUIZ",
+      "wp": true,
+      "hsh": "aadefed97100832e567cebd2e5734d21",
+      "drk": 1,
+      "top": 1,
+      "bot": 1,
+      "hs": []
+    }
+  ],
+  "tooltips": {
+    "loading": "로드 중...",
+    "previous": "이전 이미지",
+    "next": "다음 이미지",
+    "walle": "이 이미지는 바탕화면으로 다운로드할 수 없습니다.",
+    "walls": "이미지를 다운로드하세요. 이 이미지는 바탕 화면에만 사용하도록 제한됩니다."
+  }
+}

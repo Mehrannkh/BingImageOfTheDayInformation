@@ -1,0 +1,28 @@
+{
+  "images": [
+    {
+      "startdate": "20261027",
+      "fullstartdate": "202610270400",
+      "enddate": "20261028",
+      "url": "/th?id=OHR.PondCypress_FR-CA2583133681_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "urlbase": "/th?id=OHR.PondCypress_FR-CA2583133681",
+      "copyright": "Un bosquet de cyprès des étangs aux couleurs automnales, Géorgie, États-Unis (© Chris Moore/Getty Images)",
+      "copyrightlink": "https://www.bing.com/search?q=cypr%C3%A8s+des+%C3%A9tangs&form=hpcapt&filters=HpDate%3a%2220261027_0400%22",
+      "title": "Le reflet doré de la nature",
+      "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261027_PondCypress%22&FORM=HPQUIZ",
+      "wp": true,
+      "hsh": "febd763c5f99728e9b5384e6728ec5c8",
+      "drk": 1,
+      "top": 1,
+      "bot": 1,
+      "hs": []
+    }
+  ],
+  "tooltips": {
+    "loading": "Chargement en cours...",
+    "previous": "Image précédente",
+    "next": "Image suivante",
+    "walle": "Cette image n’est pas disponible pour téléchargement en tant que papier peint.",
+    "walls": "Téléchargez cette image. L’utilisation de cette image est réservée à des fins de papier peint uniquement."
+  }
+}

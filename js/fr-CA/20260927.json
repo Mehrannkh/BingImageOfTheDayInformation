@@ -1,0 +1,28 @@
+{
+  "images": [
+    {
+      "startdate": "20260927",
+      "fullstartdate": "202609270400",
+      "enddate": "20260928",
+      "url": "/th?id=OHR.DecoCrab_FR-CA5033026630_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "urlbase": "/th?id=OHR.DecoCrab_FR-CA5033026630",
+      "copyright": "Crabe décorateur sur une plume de mer, Parc national de Komodo, Indonésie (© Alex Mustard/Nature Picture Library)",
+      "copyrightlink": "https://www.bing.com/search?q=Parc+national+de+Komodo+&form=hpcapt&filters=HpDate%3a%2220260927_0400%22",
+      "title": "L’âme des profondeurs",
+      "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20260927_DecoCrab%22&FORM=HPQUIZ",
+      "wp": true,
+      "hsh": "06eb62ff0b5646c4a7030eb561bb58f2",
+      "drk": 1,
+      "top": 1,
+      "bot": 1,
+      "hs": []
+    }
+  ],
+  "tooltips": {
+    "loading": "Chargement en cours...",
+    "previous": "Image précédente",
+    "next": "Image suivante",
+    "walle": "Cette image n’est pas disponible pour téléchargement en tant que papier peint.",
+    "walls": "Téléchargez cette image. L’utilisation de cette image est réservée à des fins de papier peint uniquement."
+  }
+}

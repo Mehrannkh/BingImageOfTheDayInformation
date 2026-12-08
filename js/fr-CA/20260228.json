@@ -1,0 +1,28 @@
+{
+  "images": [
+    {
+      "startdate": "20260228",
+      "fullstartdate": "202602280500",
+      "enddate": "20260301",
+      "url": "/th?id=OHR.OloupenaFalls_FR-CA6440026394_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "urlbase": "/th?id=OHR.OloupenaFalls_FR-CA6440026394",
+      "copyright": "Les chutes d’Olo'upena, Île de Moloka'i, Hawaï, États-Unis (© Andrew Aylett/Getty Images)",
+      "copyrightlink": "https://www.bing.com/search?q=Molokai+Hawa%C3%AF&form=hpcapt&filters=HpDate%3a%2220260228_0500%22",
+      "title": "L’union entre nature et communauté",
+      "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20260228_OloupenaFalls%22&FORM=HPQUIZ",
+      "wp": true,
+      "hsh": "4ab227ed0b2aa03a2852f2b2ec0709b2",
+      "drk": 1,
+      "top": 1,
+      "bot": 1,
+      "hs": []
+    }
+  ],
+  "tooltips": {
+    "loading": "Chargement en cours...",
+    "previous": "Image précédente",
+    "next": "Image suivante",
+    "walle": "Cette image n’est pas disponible pour téléchargement en tant que papier peint.",
+    "walls": "Téléchargez cette image. L’utilisation de cette image est réservée à des fins de papier peint uniquement."
+  }
+}

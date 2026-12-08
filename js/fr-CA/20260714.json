@@ -1,0 +1,28 @@
+{
+  "images": [
+    {
+      "startdate": "20260714",
+      "fullstartdate": "202607140400",
+      "enddate": "20260715",
+      "url": "/th?id=OHR.LemonShark_FR-CA5191222812_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "urlbase": "/th?id=OHR.LemonShark_FR-CA5191222812",
+      "copyright": "Jeune requin-citron dans la mangrove, Eleuthera, Bahamas (© Shane Gross/Nature Picture Library)",
+      "copyrightlink": "https://www.bing.com/search?q=Requin+citron&form=hpcapt&filters=HpDate%3a%2220260714_0400%22",
+      "title": "Des racines et des zestes",
+      "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20260714_LemonShark%22&FORM=HPQUIZ",
+      "wp": true,
+      "hsh": "3e514675be0f1c30e23943d02174b3ff",
+      "drk": 1,
+      "top": 1,
+      "bot": 1,
+      "hs": []
+    }
+  ],
+  "tooltips": {
+    "loading": "Chargement en cours...",
+    "previous": "Image précédente",
+    "next": "Image suivante",
+    "walle": "Cette image n’est pas disponible pour téléchargement en tant que papier peint.",
+    "walls": "Téléchargez cette image. L’utilisation de cette image est réservée à des fins de papier peint uniquement."
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "images": [
+    {
+      "startdate": "20260905",
+      "fullstartdate": "202609050400",
+      "enddate": "20260906",
+      "url": "/th?id=OHR.GreenCrowned_FR-CA5694913509_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "urlbase": "/th?id=OHR.GreenCrowned_FR-CA5694913509",
+      "copyright": "Brillant à couronne verte butinant des fleurs tropicales de pinces de homard, Costa Rica (© Paul Hobson/Nature Picture Library)",
+      "copyrightlink": "https://www.bing.com/search?q=colibri+oiseau&form=hpcapt&filters=HpDate%3a%2220260905_0400%22",
+      "title": "De petits oiseaux au grand impact",
+      "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20260905_GreenCrowned%22&FORM=HPQUIZ",
+      "wp": true,
+      "hsh": "76b7f4cedd27faa582ca2689d68dd5f1",
+      "drk": 1,
+      "top": 1,
+      "bot": 1,
+      "hs": []
+    }
+  ],
+  "tooltips": {
+    "loading": "Chargement en cours...",
+    "previous": "Image précédente",
+    "next": "Image suivante",
+    "walle": "Cette image n’est pas disponible pour téléchargement en tant que papier peint.",
+    "walls": "Téléchargez cette image. L’utilisation de cette image est réservée à des fins de papier peint uniquement."
+  }
+}

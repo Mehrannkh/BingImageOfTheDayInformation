@@ -1,0 +1,28 @@
+{
+  "images": [
+    {
+      "startdate": "20261023",
+      "fullstartdate": "202610230400",
+      "enddate": "20261024",
+      "url": "/th?id=OHR.YellowstoneWolves_FR-CA5316157363_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "urlbase": "/th?id=OHR.YellowstoneWolves_FR-CA5316157363",
+      "copyright": "Deux loups gris, Parc national de Yellowstone, Wyoming, États-Unis (© John Morrison/Getty Images)",
+      "copyrightlink": "https://www.bing.com/search?q=Loups+gris&form=hpcapt&filters=HpDate%3a%2220261023_0400%22",
+      "title": "Partenaires au cœur de la nature sauvage",
+      "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261023_YellowstoneWolves%22&FORM=HPQUIZ",
+      "wp": true,
+      "hsh": "64b63eb3b32d89980a4ea4a190c57db0",
+      "drk": 1,
+      "top": 1,
+      "bot": 1,
+      "hs": []
+    }
+  ],
+  "tooltips": {
+    "loading": "Chargement en cours...",
+    "previous": "Image précédente",
+    "next": "Image suivante",
+    "walle": "Cette image n’est pas disponible pour téléchargement en tant que papier peint.",
+    "walls": "Téléchargez cette image. L’utilisation de cette image est réservée à des fins de papier peint uniquement."
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "images": [
+    {
+      "startdate": "20260805",
+      "fullstartdate": "202608050700",
+      "enddate": "20260806",
+      "url": "/th?id=OHR.FezMorocco_ROW6564333571_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "urlbase": "/th?id=OHR.FezMorocco_ROW6564333571",
+      "copyright": "Decorated gate of the Royal Palace of Fez, Morocco (© cgst26/Shutterstock)",
+      "copyrightlink": "https://www.bing.com/search?q=Royal+Palace+of+Fez&form=hpcapt",
+      "title": "Info",
+      "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20260805_FezMorocco%22&FORM=HPQUIZ",
+      "wp": true,
+      "hsh": "e33d96debe874298202bf3ffcff5f7ad",
+      "drk": 1,
+      "top": 1,
+      "bot": 1,
+      "hs": []
+    }
+  ],
+  "tooltips": {
+    "loading": "로드 중...",
+    "previous": "이전 이미지",
+    "next": "다음 이미지",
+    "walle": "이 이미지는 바탕화면으로 다운로드할 수 없습니다.",
+    "walls": "이미지를 다운로드하세요. 이 이미지는 바탕 화면에만 사용하도록 제한됩니다."
+  }
+}

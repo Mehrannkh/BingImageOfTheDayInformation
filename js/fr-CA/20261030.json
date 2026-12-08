@@ -1,0 +1,28 @@
+{
+  "images": [
+    {
+      "startdate": "20261030",
+      "fullstartdate": "202610300400",
+      "enddate": "20261031",
+      "url": "/th?id=OHR.AutumnCranes_FR-CA9805393789_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "urlbase": "/th?id=OHR.AutumnCranes_FR-CA9805393789",
+      "copyright": "Grues du Canada, Réserve faunique nationale de Bosque del Apache, Nouveau-Mexique, États-Unis (© Terry St.Louis/Getty Images)",
+      "copyrightlink": "https://www.bing.com/search?q=Grues+Canada&form=hpcapt&filters=HpDate%3a%2220261030_0400%22",
+      "title": "Il est temps de prendre son envol",
+      "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261030_AutumnCranes%22&FORM=HPQUIZ",
+      "wp": true,
+      "hsh": "f5c6017143b5e9976d947cdf610f0c79",
+      "drk": 1,
+      "top": 1,
+      "bot": 1,
+      "hs": []
+    }
+  ],
+  "tooltips": {
+    "loading": "Chargement en cours...",
+    "previous": "Image précédente",
+    "next": "Image suivante",
+    "walle": "Cette image n’est pas disponible pour téléchargement en tant que papier peint.",
+    "walls": "Téléchargez cette image. L’utilisation de cette image est réservée à des fins de papier peint uniquement."
+  }
+}

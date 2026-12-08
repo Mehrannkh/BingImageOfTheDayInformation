@@ -1,0 +1,28 @@
+{
+  "images": [
+    {
+      "startdate": "20261129",
+      "fullstartdate": "202611290500",
+      "enddate": "20261130",
+      "url": "/th?id=OHR.SommaroyBridge_FR-CA8921166014_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "urlbase": "/th?id=OHR.SommaroyBridge_FR-CA8921166014",
+      "copyright": "Pont de Sommarøy vu du ciel, Tromsø, Norvège (© Roberto Moiola/Sysaworld/Getty Images)",
+      "copyrightlink": "https://www.bing.com/search?q=Sommaroy+Norv%C3%A8ge&form=hpcapt&filters=HpDate%3a%2220261129_0500%22",
+      "title": "Effleurer la mer",
+      "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261129_SommaroyBridge%22&FORM=HPQUIZ",
+      "wp": true,
+      "hsh": "d54ac4cb07d4364d5a9cbc8452c551a5",
+      "drk": 1,
+      "top": 1,
+      "bot": 1,
+      "hs": []
+    }
+  ],
+  "tooltips": {
+    "loading": "Chargement en cours...",
+    "previous": "Image précédente",
+    "next": "Image suivante",
+    "walle": "Cette image n’est pas disponible pour téléchargement en tant que papier peint.",
+    "walls": "Téléchargez cette image. L’utilisation de cette image est réservée à des fins de papier peint uniquement."
+  }
+}

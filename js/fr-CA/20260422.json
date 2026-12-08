@@ -1,0 +1,28 @@
+{
+  "images": [
+    {
+      "startdate": "20260422",
+      "fullstartdate": "202604220400",
+      "enddate": "20260423",
+      "url": "/th?id=OHR.TartuEstonia_FR-CA1772107471_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "urlbase": "/th?id=OHR.TartuEstonia_FR-CA1772107471",
+      "copyright": "Réserve naturelle d’Alam-Pedja, Tartu, Estonie (© Sven Zacek/Nature Picture Library)",
+      "copyrightlink": "https://www.bing.com/search?q=Jour+de+la+Terre&form=hpcapt&filters=HpDate%3a%2220260422_0400%22",
+      "title": "Le pouvoir de la revendication",
+      "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20260422_TartuEstonia%22&FORM=HPQUIZ",
+      "wp": true,
+      "hsh": "7d14c4dbf3b3506fd1346a8e9ee2cea9",
+      "drk": 1,
+      "top": 1,
+      "bot": 1,
+      "hs": []
+    }
+  ],
+  "tooltips": {
+    "loading": "Chargement en cours...",
+    "previous": "Image précédente",
+    "next": "Image suivante",
+    "walle": "Cette image n’est pas disponible pour téléchargement en tant que papier peint.",
+    "walls": "Téléchargez cette image. L’utilisation de cette image est réservée à des fins de papier peint uniquement."
+  }
+}

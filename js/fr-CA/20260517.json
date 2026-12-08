@@ -1,0 +1,28 @@
+{
+  "images": [
+    {
+      "startdate": "20260517",
+      "fullstartdate": "202605170400",
+      "enddate": "20260518",
+      "url": "/th?id=OHR.ShenandoahSunset_FR-CA3281673722_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "urlbase": "/th?id=OHR.ShenandoahSunset_FR-CA3281673722",
+      "copyright": "Hawksbill Mountain, Parc national de Shenandoah, Virginie, États-Unis (© John Baggaley/Getty Images)",
+      "copyrightlink": "https://www.bing.com/search?q=sommet+Hawksbill+Mountain&form=hpcapt&filters=HpDate%3a%2220260517_0400%22",
+      "title": "Sommet paisible, vue éclatante",
+      "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20260517_ShenandoahSunset%22&FORM=HPQUIZ",
+      "wp": true,
+      "hsh": "d066875255cacc0cfb46d58c73887261",
+      "drk": 1,
+      "top": 1,
+      "bot": 1,
+      "hs": []
+    }
+  ],
+  "tooltips": {
+    "loading": "Chargement en cours...",
+    "previous": "Image précédente",
+    "next": "Image suivante",
+    "walle": "Cette image n’est pas disponible pour téléchargement en tant que papier peint.",
+    "walls": "Téléchargez cette image. L’utilisation de cette image est réservée à des fins de papier peint uniquement."
+  }
+}

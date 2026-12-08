@@ -1,0 +1,28 @@
+{
+  "images": [
+    {
+      "startdate": "20260429",
+      "fullstartdate": "202604290400",
+      "enddate": "20260430",
+      "url": "/th?id=OHR.BelemTowerBank_FR-CA1177429955_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "urlbase": "/th?id=OHR.BelemTowerBank_FR-CA1177429955",
+      "copyright": "Tour de Belém au bord du Tage, Lisbonne, Portugal (© f9photos/Getty Images)",
+      "copyrightlink": "https://www.bing.com/search?q=Tour+de+Bel%C3%A9m&form=hpcapt&filters=HpDate%3a%2220260429_0400%22",
+      "title": "L’histoire gravée dans la pierre",
+      "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20260429_BelemTowerBank%22&FORM=HPQUIZ",
+      "wp": true,
+      "hsh": "bb2042e5b77708a9bee890d4295ded88",
+      "drk": 1,
+      "top": 1,
+      "bot": 1,
+      "hs": []
+    }
+  ],
+  "tooltips": {
+    "loading": "Chargement en cours...",
+    "previous": "Image précédente",
+    "next": "Image suivante",
+    "walle": "Cette image n’est pas disponible pour téléchargement en tant que papier peint.",
+    "walls": "Téléchargez cette image. L’utilisation de cette image est réservée à des fins de papier peint uniquement."
+  }
+}

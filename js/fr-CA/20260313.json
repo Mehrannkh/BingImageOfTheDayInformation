@@ -1,0 +1,28 @@
+{
+  "images": [
+    {
+      "startdate": "20260313",
+      "fullstartdate": "202603130400",
+      "enddate": "20260314",
+      "url": "/th?id=OHR.VendeeVaults_FR-CA6863669455_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "urlbase": "/th?id=OHR.VendeeVaults_FR-CA6863669455",
+      "copyright": "Voûtes de Notre-Dame de Bon-Port, Les Sables-d'Olonne, France (© Helmut Meyer zur Capellen/Alamy)",
+      "copyrightlink": "https://www.bing.com/search?q=Notre-Dame+de+Bon-Port+Les-Sables+France&form=hpcapt&filters=HpDate%3a%2220260313_0400%22",
+      "title": "Une œuvre d’art en pierre",
+      "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20260313_VendeeVaults%22&FORM=HPQUIZ",
+      "wp": true,
+      "hsh": "9140ee6a39446e1c1423b42b13518994",
+      "drk": 1,
+      "top": 1,
+      "bot": 1,
+      "hs": []
+    }
+  ],
+  "tooltips": {
+    "loading": "Chargement en cours...",
+    "previous": "Image précédente",
+    "next": "Image suivante",
+    "walle": "Cette image n’est pas disponible pour téléchargement en tant que papier peint.",
+    "walls": "Téléchargez cette image. L’utilisation de cette image est réservée à des fins de papier peint uniquement."
+  }
+}

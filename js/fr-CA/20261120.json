@@ -1,0 +1,28 @@
+{
+  "images": [
+    {
+      "startdate": "20261120",
+      "fullstartdate": "202611200500",
+      "enddate": "20261121",
+      "url": "/th?id=OHR.Megaptera_FR-CA7010941954_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "urlbase": "/th?id=OHR.Megaptera_FR-CA7010941954",
+      "copyright": "Baleine à bosse (Megaptera novaeangliae) en plongée, Kvaløya, Troms, nord de la Norvège (© Espen Bergersen/Minden Pictures)",
+      "copyrightlink": "https://www.bing.com/search?q=baleine+%C3%A0+bosse&form=hpcapt&filters=HpDate%3a%2220261120_0500%22",
+      "title": "Festin dans les fjords",
+      "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261120_Megaptera%22&FORM=HPQUIZ",
+      "wp": true,
+      "hsh": "7a599c0664d4adfb2747e3dc3464b02e",
+      "drk": 1,
+      "top": 1,
+      "bot": 1,
+      "hs": []
+    }
+  ],
+  "tooltips": {
+    "loading": "Chargement en cours...",
+    "previous": "Image précédente",
+    "next": "Image suivante",
+    "walle": "Cette image n’est pas disponible pour téléchargement en tant que papier peint.",
+    "walls": "Téléchargez cette image. L’utilisation de cette image est réservée à des fins de papier peint uniquement."
+  }
+}

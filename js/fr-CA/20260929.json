@@ -1,0 +1,28 @@
+{
+  "images": [
+    {
+      "startdate": "20260929",
+      "fullstartdate": "202609290400",
+      "enddate": "20260930",
+      "url": "/th?id=OHR.KasilofRiver_FR-CA9696942647_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "urlbase": "/th?id=OHR.KasilofRiver_FR-CA9696942647",
+      "copyright": "Les eaux bleues de la rivière Kasilof, Alaska, États-Unis (© jared lloyd/Getty Images)",
+      "copyrightlink": "https://www.bing.com/search?q=rivi%C3%A8re+Kasilof+Alaska&form=hpcapt&filters=HpDate%3a%2220260929_0400%22",
+      "title": "Née des glaciers",
+      "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20260929_KasilofRiver%22&FORM=HPQUIZ",
+      "wp": true,
+      "hsh": "cabed7e0c63c6b940a9eed1326e03b7e",
+      "drk": 1,
+      "top": 1,
+      "bot": 1,
+      "hs": []
+    }
+  ],
+  "tooltips": {
+    "loading": "Chargement en cours...",
+    "previous": "Image précédente",
+    "next": "Image suivante",
+    "walle": "Cette image n’est pas disponible pour téléchargement en tant que papier peint.",
+    "walls": "Téléchargez cette image. L’utilisation de cette image est réservée à des fins de papier peint uniquement."
+  }
+}

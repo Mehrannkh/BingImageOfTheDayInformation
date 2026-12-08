@@ -1,0 +1,28 @@
+{
+  "images": [
+    {
+      "startdate": "20260511",
+      "fullstartdate": "202605110400",
+      "enddate": "20260512",
+      "url": "/th?id=OHR.QueenslandReef_FR-CA1633759764_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "urlbase": "/th?id=OHR.QueenslandReef_FR-CA1633759764",
+      "copyright": "Vue aérienne de la Grande Barrière de Corail, Queensland, Australie (© Francesco Riccardo Iacomino/Getty Images)",
+      "copyrightlink": "https://www.bing.com/search?q=Grande+Barri%C3%A8re+de+Corail+Australie&form=hpcapt&filters=HpDate%3a%2220260511_0400%22",
+      "title": "Une architecture sous-marine",
+      "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20260511_QueenslandReef%22&FORM=HPQUIZ",
+      "wp": true,
+      "hsh": "a35f6c27b4d99b5689473f5ccf4ea9f4",
+      "drk": 1,
+      "top": 1,
+      "bot": 1,
+      "hs": []
+    }
+  ],
+  "tooltips": {
+    "loading": "Chargement en cours...",
+    "previous": "Image précédente",
+    "next": "Image suivante",
+    "walle": "Cette image n’est pas disponible pour téléchargement en tant que papier peint.",
+    "walls": "Téléchargez cette image. L’utilisation de cette image est réservée à des fins de papier peint uniquement."
+  }
+}

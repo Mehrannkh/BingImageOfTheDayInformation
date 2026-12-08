@@ -1,0 +1,28 @@
+{
+  "images": [
+    {
+      "startdate": "20260220",
+      "fullstartdate": "202602200500",
+      "enddate": "20260221",
+      "url": "/th?id=OHR.AdamsFirefall_FR-CA5596610084_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "urlbase": "/th?id=OHR.AdamsFirefall_FR-CA5596610084",
+      "copyright": "La chute d’Horsetail, Parc national de Yosemite, Californie, États-Unis (© Jorge Villalba/Getty Images)",
+      "copyrightlink": "https://www.bing.com/search?q=chute+Horsetail+Yosemite&form=hpcapt&filters=HpDate%3a%2220260220_0500%22",
+      "title": "Quand la neige fond en lave",
+      "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20260220_AdamsFirefall%22&FORM=HPQUIZ",
+      "wp": true,
+      "hsh": "a87848d0e01d46c835c6b9da1578e9c6",
+      "drk": 1,
+      "top": 1,
+      "bot": 1,
+      "hs": []
+    }
+  ],
+  "tooltips": {
+    "loading": "Chargement en cours...",
+    "previous": "Image précédente",
+    "next": "Image suivante",
+    "walle": "Cette image n’est pas disponible pour téléchargement en tant que papier peint.",
+    "walls": "Téléchargez cette image. L’utilisation de cette image est réservée à des fins de papier peint uniquement."
+  }
+}

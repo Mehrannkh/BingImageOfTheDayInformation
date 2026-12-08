@@ -1,0 +1,28 @@
+{
+  "images": [
+    {
+      "startdate": "20261001",
+      "fullstartdate": "202610010300",
+      "enddate": "20261002",
+      "url": "/th?id=OHR.GreenLake_PT-BR0948770849_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "urlbase": "/th?id=OHR.GreenLake_PT-BR0948770849",
+      "copyright": "Vista aérea da Lagoa Verde, Angra dos Reis, Rio de Janeiro (© Avalon/Getty Images)",
+      "copyrightlink": "https://www.bing.com/search?q=Angra+dos+Reis&form=hpcapt&mkt=pt-br",
+      "title": "O segredo da Lagoa Verde",
+      "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261001_GreenLake%22&FORM=HPQUIZ",
+      "wp": true,
+      "hsh": "d13f19473bc9ef5d67c874d953fb0357",
+      "drk": 1,
+      "top": 1,
+      "bot": 1,
+      "hs": []
+    }
+  ],
+  "tooltips": {
+    "loading": "Carregando...",
+    "previous": "Imagem anterior",
+    "next": "Próxima imagem",
+    "walle": "Esta imagem não está disponível para ser baixada como papel de parede.",
+    "walls": "Baixe esta imagem. O uso desta imagem é restrito ao papel de parede."
+  }
+}

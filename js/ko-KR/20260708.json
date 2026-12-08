@@ -1,0 +1,28 @@
+{
+  "images": [
+    {
+      "startdate": "20260708",
+      "fullstartdate": "202607080700",
+      "enddate": "20260709",
+      "url": "/th?id=OHR.LakeAtitlan_ROW9281108051_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "urlbase": "/th?id=OHR.LakeAtitlan_ROW9281108051",
+      "copyright": "Sunrise at Lake Atitlán, Guatemala (© shayes17/Getty Images)",
+      "copyrightlink": "https://www.bing.com/search?q=Lake+Atitlan+Guatemala&form=hpcapt",
+      "title": "Info",
+      "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20260708_LakeAtitlan%22&FORM=HPQUIZ",
+      "wp": true,
+      "hsh": "ef71c2bc5e89aff57ee92ab639505547",
+      "drk": 1,
+      "top": 1,
+      "bot": 1,
+      "hs": []
+    }
+  ],
+  "tooltips": {
+    "loading": "로드 중...",
+    "previous": "이전 이미지",
+    "next": "다음 이미지",
+    "walle": "이 이미지는 바탕화면으로 다운로드할 수 없습니다.",
+    "walls": "이미지를 다운로드하세요. 이 이미지는 바탕 화면에만 사용하도록 제한됩니다."
+  }
+}

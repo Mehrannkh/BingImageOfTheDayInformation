@@ -1,0 +1,28 @@
+{
+  "images": [
+    {
+      "startdate": "20260420",
+      "fullstartdate": "202604200700",
+      "enddate": "20260421",
+      "url": "/th?id=OHR.SunsetKiva_ROW8130256678_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "urlbase": "/th?id=OHR.SunsetKiva_ROW8130256678",
+      "copyright": "Sunset in Canyonlands National Park, Moab, Utah, United States (© Jason Hatfield/Tandem Stills + Motion)",
+      "copyrightlink": "https://www.bing.com/search?q=Canyonlands+National+Park+Moab&form=hpcapt",
+      "title": "Info",
+      "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20260420_SunsetKiva%22&FORM=HPQUIZ",
+      "wp": true,
+      "hsh": "458a94da3cbb083ce0a917a13ce4ac77",
+      "drk": 1,
+      "top": 1,
+      "bot": 1,
+      "hs": []
+    }
+  ],
+  "tooltips": {
+    "loading": "로드 중...",
+    "previous": "이전 이미지",
+    "next": "다음 이미지",
+    "walle": "이 이미지는 바탕화면으로 다운로드할 수 없습니다.",
+    "walls": "이미지를 다운로드하세요. 이 이미지는 바탕 화면에만 사용하도록 제한됩니다."
+  }
+}

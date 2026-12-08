@@ -1,0 +1,28 @@
+{
+  "images": [
+    {
+      "startdate": "20260407",
+      "fullstartdate": "202604070400",
+      "enddate": "20260408",
+      "url": "/th?id=OHR.BeaverPortrait_FR-CA0843155058_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "urlbase": "/th?id=OHR.BeaverPortrait_FR-CA0843155058",
+      "copyright": "Castor, Allemagne (© Andyworks/Getty Images)",
+      "copyrightlink": "https://www.bing.com/search?q=castor+rongeur&form=hpcapt&filters=HpDate%3a%2220260407_0400%22",
+      "title": "Une branche à la fois",
+      "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20260407_BeaverPortrait%22&FORM=HPQUIZ",
+      "wp": true,
+      "hsh": "8da9c20a0ab3811c3cbaae35dffb53a5",
+      "drk": 1,
+      "top": 1,
+      "bot": 1,
+      "hs": []
+    }
+  ],
+  "tooltips": {
+    "loading": "Chargement en cours...",
+    "previous": "Image précédente",
+    "next": "Image suivante",
+    "walle": "Cette image n’est pas disponible pour téléchargement en tant que papier peint.",
+    "walls": "Téléchargez cette image. L’utilisation de cette image est réservée à des fins de papier peint uniquement."
+  }
+}

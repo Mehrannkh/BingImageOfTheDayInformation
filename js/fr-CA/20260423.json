@@ -1,0 +1,28 @@
+{
+  "images": [
+    {
+      "startdate": "20260423",
+      "fullstartdate": "202604230400",
+      "enddate": "20260424",
+      "url": "/th?id=OHR.HathawayCottage_FR-CA3516650113_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "urlbase": "/th?id=OHR.HathawayCottage_FR-CA3516650113",
+      "copyright": "Cottage d’Anne Hathaway, Stratford-upon-Avon, Angleterre (© David Steele/Shutterstock)",
+      "copyrightlink": "https://www.bing.com/search?q=Shakespeare&form=hpcapt&filters=HpDate%3a%2220260423_0400%22",
+      "title": "Un cottage plein d’histoires",
+      "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20260423_HathawayCottage%22&FORM=HPQUIZ",
+      "wp": false,
+      "hsh": "951ac6bf6704ec6f15a2d670b2521e58",
+      "drk": 1,
+      "top": 1,
+      "bot": 1,
+      "hs": []
+    }
+  ],
+  "tooltips": {
+    "loading": "Chargement en cours...",
+    "previous": "Image précédente",
+    "next": "Image suivante",
+    "walle": "Cette image n’est pas disponible pour téléchargement en tant que papier peint.",
+    "walls": "Téléchargez cette image. L’utilisation de cette image est réservée à des fins de papier peint uniquement."
+  }
+}

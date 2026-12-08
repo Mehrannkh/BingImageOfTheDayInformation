@@ -1,0 +1,28 @@
+{
+  "images": [
+    {
+      "startdate": "20260924",
+      "fullstartdate": "202609240700",
+      "enddate": "20260925",
+      "url": "/th?id=OHR.CastelmezzanoItaly_ROW3044667748_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "urlbase": "/th?id=OHR.CastelmezzanoItaly_ROW3044667748",
+      "copyright": "Castelmezzano, Basilicata, Italy (© Sean Pavone/Getty Images)",
+      "copyrightlink": "https://www.bing.com/search?q=Castelmezzano&form=hpcapt",
+      "title": "Info",
+      "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20260924_CastelmezzanoItaly%22&FORM=HPQUIZ",
+      "wp": true,
+      "hsh": "55ccf4b6b1e5b8fef078f657120ff5f7",
+      "drk": 1,
+      "top": 1,
+      "bot": 1,
+      "hs": []
+    }
+  ],
+  "tooltips": {
+    "loading": "로드 중...",
+    "previous": "이전 이미지",
+    "next": "다음 이미지",
+    "walle": "이 이미지는 바탕화면으로 다운로드할 수 없습니다.",
+    "walls": "이미지를 다운로드하세요. 이 이미지는 바탕 화면에만 사용하도록 제한됩니다."
+  }
+}

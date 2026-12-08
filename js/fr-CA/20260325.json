@@ -1,0 +1,28 @@
+{
+  "images": [
+    {
+      "startdate": "20260325",
+      "fullstartdate": "202603250400",
+      "enddate": "20260326",
+      "url": "/th?id=OHR.AlbertaSnowMts_FR-CA5655798971_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "urlbase": "/th?id=OHR.AlbertaSnowMts_FR-CA5655798971",
+      "copyright": "Pins se reflétant sur l’étang Forgetmenot, Kananaskis Country, Alberta (© chinaface/Getty images)",
+      "copyrightlink": "https://www.bing.com/search?q=Kananaskis+Country+Alberta&form=hpcapt&filters=HpDate%3a%2220260325_0400%22",
+      "title": "Une vue inspirant la sérénité",
+      "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20260325_AlbertaSnowMts%22&FORM=HPQUIZ",
+      "wp": true,
+      "hsh": "c064122b169e2c1ca0f5777872ccf35f",
+      "drk": 1,
+      "top": 1,
+      "bot": 1,
+      "hs": []
+    }
+  ],
+  "tooltips": {
+    "loading": "Chargement en cours...",
+    "previous": "Image précédente",
+    "next": "Image suivante",
+    "walle": "Cette image n’est pas disponible pour téléchargement en tant que papier peint.",
+    "walls": "Téléchargez cette image. L’utilisation de cette image est réservée à des fins de papier peint uniquement."
+  }
+}

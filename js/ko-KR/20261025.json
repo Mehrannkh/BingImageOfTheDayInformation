@@ -1,0 +1,28 @@
+{
+  "images": [
+    {
+      "startdate": "20261025",
+      "fullstartdate": "202610250700",
+      "enddate": "20261026",
+      "url": "/th?id=OHR.MaligneFest_ROW1322674228_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "urlbase": "/th?id=OHR.MaligneFest_ROW1322674228",
+      "copyright": "Maligne Lake, Jasper National Park, Alberta, Canada (© Andrey Popov/Getty Images)",
+      "copyrightlink": "https://www.bing.com/search?q=Jasper+National+Park&form=hpcapt",
+      "title": "Info",
+      "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261025_MaligneFest%22&FORM=HPQUIZ",
+      "wp": true,
+      "hsh": "17b642526f8f7369c0bd9ce98a9554fc",
+      "drk": 1,
+      "top": 1,
+      "bot": 1,
+      "hs": []
+    }
+  ],
+  "tooltips": {
+    "loading": "로드 중...",
+    "previous": "이전 이미지",
+    "next": "다음 이미지",
+    "walle": "이 이미지는 바탕화면으로 다운로드할 수 없습니다.",
+    "walls": "이미지를 다운로드하세요. 이 이미지는 바탕 화면에만 사용하도록 제한됩니다."
+  }
+}

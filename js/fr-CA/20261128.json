@@ -1,0 +1,28 @@
+{
+  "images": [
+    {
+      "startdate": "20261128",
+      "fullstartdate": "202611280500",
+      "enddate": "20261129",
+      "url": "/th?id=OHR.VltavaPrague_FR-CA8756613835_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "urlbase": "/th?id=OHR.VltavaPrague_FR-CA8756613835",
+      "copyright": "Vieille Ville et rivière Vltava, Prague, Tchéquie (© Lara_Uhryn/Getty Images)",
+      "copyrightlink": "https://www.bing.com/search?q=Prague+ponts&form=hpcapt&filters=HpDate%3a%2220261128_0500%22",
+      "title": "Des ponts qui traversent le temps",
+      "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261128_VltavaPrague%22&FORM=HPQUIZ",
+      "wp": true,
+      "hsh": "6f46d226d17a84c0c7f66bfa756a6267",
+      "drk": 1,
+      "top": 1,
+      "bot": 1,
+      "hs": []
+    }
+  ],
+  "tooltips": {
+    "loading": "Chargement en cours...",
+    "previous": "Image précédente",
+    "next": "Image suivante",
+    "walle": "Cette image n’est pas disponible pour téléchargement en tant que papier peint.",
+    "walls": "Téléchargez cette image. L’utilisation de cette image est réservée à des fins de papier peint uniquement."
+  }
+}

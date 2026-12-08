@@ -1,0 +1,28 @@
+{
+  "images": [
+    {
+      "startdate": "20260327",
+      "fullstartdate": "202603270700",
+      "enddate": "20260328",
+      "url": "/th?id=OHR.AuroraIsland_ROW4443502358_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "urlbase": "/th?id=OHR.AuroraIsland_ROW4443502358",
+      "copyright": "Aurora over Spirit Island on Maligne Lake, Jasper National Park, Alberta, Canada (© Mumemories/Getty Images)",
+      "copyrightlink": "https://www.bing.com/search?q=Maligne+Lake+Canada&form=hpcapt",
+      "title": "Info",
+      "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20260327_AuroraIsland%22&FORM=HPQUIZ",
+      "wp": true,
+      "hsh": "bb9ed6860b77a87865018641de94de0f",
+      "drk": 1,
+      "top": 1,
+      "bot": 1,
+      "hs": []
+    }
+  ],
+  "tooltips": {
+    "loading": "로드 중...",
+    "previous": "이전 이미지",
+    "next": "다음 이미지",
+    "walle": "이 이미지는 바탕화면으로 다운로드할 수 없습니다.",
+    "walls": "이미지를 다운로드하세요. 이 이미지는 바탕 화면에만 사용하도록 제한됩니다."
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "images": [
+    {
+      "startdate": "20260718",
+      "fullstartdate": "202607180400",
+      "enddate": "20260719",
+      "url": "/th?id=OHR.DevilsBridge_FR-CA6046271427_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "urlbase": "/th?id=OHR.DevilsBridge_FR-CA6046271427",
+      "copyright": "Pont du Diable dans le parc aux rhododendrons de Kromlau, en Saxe, Allemagne (© Mike Mareen/Getty Images)",
+      "copyrightlink": "https://www.bing.com/search?q=Parc+paysager+de+Kromlau&form=hpcapt&filters=HpDate%3a%2220260718_0400%22",
+      "title": "La boucle du temps",
+      "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20260718_DevilsBridge%22&FORM=HPQUIZ",
+      "wp": true,
+      "hsh": "6592bea999994cec274fcc96d6edb22e",
+      "drk": 1,
+      "top": 1,
+      "bot": 1,
+      "hs": []
+    }
+  ],
+  "tooltips": {
+    "loading": "Chargement en cours...",
+    "previous": "Image précédente",
+    "next": "Image suivante",
+    "walle": "Cette image n’est pas disponible pour téléchargement en tant que papier peint.",
+    "walls": "Téléchargez cette image. L’utilisation de cette image est réservée à des fins de papier peint uniquement."
+  }
+}

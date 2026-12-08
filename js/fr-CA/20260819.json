@@ -1,0 +1,28 @@
+{
+  "images": [
+    {
+      "startdate": "20260819",
+      "fullstartdate": "202608190400",
+      "enddate": "20260820",
+      "url": "/th?id=OHR.WhyteCliffP_FR-CA5468356584_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "urlbase": "/th?id=OHR.WhyteCliffP_FR-CA5468356584",
+      "copyright": "Whytecliff Park, West Vancouver, Colombie-Britannique (© Aolin Chen/Getty Images)",
+      "copyrightlink": "https://www.bing.com/search?q=Whytecliff+Park+Colombie-Britannique&form=hpcapt&filters=HpDate%3a%2220260819_0400%22",
+      "title": "Un chemin entre les vagues",
+      "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20260819_WhyteCliffP%22&FORM=HPQUIZ",
+      "wp": true,
+      "hsh": "f5933fae897086dde1ee8b634bb39d54",
+      "drk": 1,
+      "top": 1,
+      "bot": 1,
+      "hs": []
+    }
+  ],
+  "tooltips": {
+    "loading": "Chargement en cours...",
+    "previous": "Image précédente",
+    "next": "Image suivante",
+    "walle": "Cette image n’est pas disponible pour téléchargement en tant que papier peint.",
+    "walls": "Téléchargez cette image. L’utilisation de cette image est réservée à des fins de papier peint uniquement."
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "images": [
+    {
+      "startdate": "20260829",
+      "fullstartdate": "202608290400",
+      "enddate": "20260830",
+      "url": "/th?id=OHR.SantaCatarina_FR-CA8739192894_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "urlbase": "/th?id=OHR.SantaCatarina_FR-CA8739192894",
+      "copyright": "Vue aérienne de surfeurs, Santa Catarina, Brésil (© Wonderful Nature/Shutterstock)",
+      "copyrightlink": "https://www.bing.com/search?q=Br%C3%A9sil+Santa+Catarina&form=hpcapt&filters=HpDate%3a%2220260829_0400%22",
+      "title": "L’art de lire entre les vagues",
+      "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20260829_SantaCatarina%22&FORM=HPQUIZ",
+      "wp": true,
+      "hsh": "b9fb97d7a1ab6db802656ef28448ba13",
+      "drk": 1,
+      "top": 1,
+      "bot": 1,
+      "hs": []
+    }
+  ],
+  "tooltips": {
+    "loading": "Chargement en cours...",
+    "previous": "Image précédente",
+    "next": "Image suivante",
+    "walle": "Cette image n’est pas disponible pour téléchargement en tant que papier peint.",
+    "walls": "Téléchargez cette image. L’utilisation de cette image est réservée à des fins de papier peint uniquement."
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "images": [
+    {
+      "startdate": "20260726",
+      "fullstartdate": "202607260700",
+      "enddate": "20260727",
+      "url": "/th?id=OHR.RedMangroveSunrise_ROW3783408236_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "urlbase": "/th?id=OHR.RedMangroveSunrise_ROW3783408236",
+      "copyright": "Sunrise on a red mangrove in the Pig Keys, Honduras (© Mac Stone/Tandem Stills + Motion)",
+      "copyrightlink": "https://www.bing.com/search?q=Red+mangrove&form=hpcapt",
+      "title": "Info",
+      "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20260726_RedMangroveSunrise%22&FORM=HPQUIZ",
+      "wp": true,
+      "hsh": "5d6f3cc8c4510c5bf3c0f5445fd487c3",
+      "drk": 1,
+      "top": 1,
+      "bot": 1,
+      "hs": []
+    }
+  ],
+  "tooltips": {
+    "loading": "로드 중...",
+    "previous": "이전 이미지",
+    "next": "다음 이미지",
+    "walle": "이 이미지는 바탕화면으로 다운로드할 수 없습니다.",
+    "walls": "이미지를 다운로드하세요. 이 이미지는 바탕 화면에만 사용하도록 제한됩니다."
+  }
+}

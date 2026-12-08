@@ -1,0 +1,28 @@
+{
+  "images": [
+    {
+      "startdate": "20260906",
+      "fullstartdate": "202609060700",
+      "enddate": "20260907",
+      "url": "/th?id=OHR.LakeFyans_ROW1462162104_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "urlbase": "/th?id=OHR.LakeFyans_ROW1462162104",
+      "copyright": "Lake Fyans, Grampians National Park, Victoria, Australia (© tracielouise/Getty Images)",
+      "copyrightlink": "https://www.bing.com/search?q=Grampians+National+Park+Victoria&form=hpcapt",
+      "title": "Info",
+      "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20260906_LakeFyans%22&FORM=HPQUIZ",
+      "wp": true,
+      "hsh": "da59f6459111bf28884eca649cd3ef46",
+      "drk": 1,
+      "top": 1,
+      "bot": 1,
+      "hs": []
+    }
+  ],
+  "tooltips": {
+    "loading": "로드 중...",
+    "previous": "이전 이미지",
+    "next": "다음 이미지",
+    "walle": "이 이미지는 바탕화면으로 다운로드할 수 없습니다.",
+    "walls": "이미지를 다운로드하세요. 이 이미지는 바탕 화면에만 사용하도록 제한됩니다."
+  }
+}

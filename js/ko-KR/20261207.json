@@ -1,0 +1,28 @@
+{
+  "images": [
+    {
+      "startdate": "20261207",
+      "fullstartdate": "202612070800",
+      "enddate": "20261208",
+      "url": "/th?id=OHR.BNPsunrise_ROW9591741388_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "urlbase": "/th?id=OHR.BNPsunrise_ROW9591741388",
+      "copyright": "Moraine Lake, Banff National Park, Canada (© sara_winter/Getty Images)",
+      "copyrightlink": "https://www.bing.com/search?q=Moraine+Lake+Banff+National+Park&form=hpcapt",
+      "title": "Info",
+      "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261207_BNPsunrise%22&FORM=HPQUIZ",
+      "wp": true,
+      "hsh": "df279560ff4a17124263d3ee6723d6af",
+      "drk": 1,
+      "top": 1,
+      "bot": 1,
+      "hs": []
+    }
+  ],
+  "tooltips": {
+    "loading": "로드 중...",
+    "previous": "이전 이미지",
+    "next": "다음 이미지",
+    "walle": "이 이미지는 바탕화면으로 다운로드할 수 없습니다.",
+    "walls": "이미지를 다운로드하세요. 이 이미지는 바탕 화면에만 사용하도록 제한됩니다."
+  }
+}

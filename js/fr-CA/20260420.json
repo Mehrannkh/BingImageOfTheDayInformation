@@ -1,0 +1,28 @@
+{
+  "images": [
+    {
+      "startdate": "20260420",
+      "fullstartdate": "202604200400",
+      "enddate": "20260421",
+      "url": "/th?id=OHR.MapleExtraction_FR-CA2422380458_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "urlbase": "/th?id=OHR.MapleExtraction_FR-CA2422380458",
+      "copyright": "Seaux à sève suspendus aux érables, utilisés pour la fabrication de sirop d’érable (© capecodphoto/Getty Images)",
+      "copyrightlink": "https://www.bing.com/search?q=sirop+d%E2%80%99%C3%A9rable&form=hpcapt&filters=HpDate%3a%2220260420_0400%22",
+      "title": "L’or liquide canadien",
+      "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20260420_MapleExtraction%22&FORM=HPQUIZ",
+      "wp": true,
+      "hsh": "fbc433e074bacc312321e7b30015bce8",
+      "drk": 1,
+      "top": 1,
+      "bot": 1,
+      "hs": []
+    }
+  ],
+  "tooltips": {
+    "loading": "Chargement en cours...",
+    "previous": "Image précédente",
+    "next": "Image suivante",
+    "walle": "Cette image n’est pas disponible pour téléchargement en tant que papier peint.",
+    "walls": "Téléchargez cette image. L’utilisation de cette image est réservée à des fins de papier peint uniquement."
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "images": [
+    {
+      "startdate": "20261101",
+      "fullstartdate": "202611010400",
+      "enddate": "20261102",
+      "url": "/th?id=OHR.SchwarzwaldAutumn_FR-CA0751040857_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "urlbase": "/th?id=OHR.SchwarzwaldAutumn_FR-CA0751040857",
+      "copyright": "Forêt-Noire, Bade-Wurtemberg, Allemagne (© Britus/Getty Images)",
+      "copyrightlink": "https://www.bing.com/search?q=For%C3%AAt-Noire+Bade-Wurtemberg+Allemagne&form=hpcapt&filters=HpDate%3a%2220261101_0400%22",
+      "title": "Brume entre les arbres",
+      "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261101_SchwarzwaldAutumn%22&FORM=HPQUIZ",
+      "wp": true,
+      "hsh": "dba2e638c4b1447418235a1b79a63527",
+      "drk": 1,
+      "top": 1,
+      "bot": 1,
+      "hs": []
+    }
+  ],
+  "tooltips": {
+    "loading": "Chargement en cours...",
+    "previous": "Image précédente",
+    "next": "Image suivante",
+    "walle": "Cette image n’est pas disponible pour téléchargement en tant que papier peint.",
+    "walls": "Téléchargez cette image. L’utilisation de cette image est réservée à des fins de papier peint uniquement."
+  }
+}

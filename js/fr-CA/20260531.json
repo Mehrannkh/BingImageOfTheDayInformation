@@ -1,0 +1,28 @@
+{
+  "images": [
+    {
+      "startdate": "20260531",
+      "fullstartdate": "202605310400",
+      "enddate": "20260601",
+      "url": "/th?id=OHR.HumberRiverTrail_FR-CA4592084106_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "urlbase": "/th?id=OHR.HumberRiverTrail_FR-CA4592084106",
+      "copyright": "Rivière Humber dans la zone de conservation Boyd, Woodbridge, Vaughan, Ontario (© jimfeng/Getty Images)",
+      "copyrightlink": "https://www.bing.com/search?q=Zone+de+Conservation+Boyd+Vaughan&form=hpcapt&filters=HpDate%3a%2220260531_0400%22",
+      "title": "Suivez le courant",
+      "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20260531_HumberRiverTrail%22&FORM=HPQUIZ",
+      "wp": true,
+      "hsh": "815067603255712d09e3a64ea558b584",
+      "drk": 1,
+      "top": 1,
+      "bot": 1,
+      "hs": []
+    }
+  ],
+  "tooltips": {
+    "loading": "Chargement en cours...",
+    "previous": "Image précédente",
+    "next": "Image suivante",
+    "walle": "Cette image n’est pas disponible pour téléchargement en tant que papier peint.",
+    "walls": "Téléchargez cette image. L’utilisation de cette image est réservée à des fins de papier peint uniquement."
+  }
+}

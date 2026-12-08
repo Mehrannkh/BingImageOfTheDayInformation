@@ -1,0 +1,28 @@
+{
+  "images": [
+    {
+      "startdate": "20260316",
+      "fullstartdate": "202603160400",
+      "enddate": "20260317",
+      "url": "/th?id=OHR.AuroraIsland_FR-CA8140041346_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "urlbase": "/th?id=OHR.AuroraIsland_FR-CA8140041346",
+      "copyright": "Aurores boréales sur Spirit Island, Lac Maligne, Parc national de Jasper, Alberta (© Mumemories/istock/Getty Images)",
+      "copyrightlink": "https://www.bing.com/search?q=Lac+Maligne+Canada&form=hpcapt&filters=HpDate%3a%2220260316_0400%22",
+      "title": "Un spectacle inoubliable",
+      "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20260316_AuroraIsland%22&FORM=HPQUIZ",
+      "wp": true,
+      "hsh": "f2d35b6b56957e996587b26afbc3d0e8",
+      "drk": 1,
+      "top": 1,
+      "bot": 1,
+      "hs": []
+    }
+  ],
+  "tooltips": {
+    "loading": "Chargement en cours...",
+    "previous": "Image précédente",
+    "next": "Image suivante",
+    "walle": "Cette image n’est pas disponible pour téléchargement en tant que papier peint.",
+    "walls": "Téléchargez cette image. L’utilisation de cette image est réservée à des fins de papier peint uniquement."
+  }
+}
