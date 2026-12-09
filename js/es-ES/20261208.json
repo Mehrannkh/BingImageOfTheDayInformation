@@ -1,0 +1,28 @@
+{
+  "images": [
+    {
+      "startdate": "20261208",
+      "fullstartdate": "202612082300",
+      "enddate": "20261209",
+      "url": "/th?id=OHR.TempleApollo_ES-ES9355754058_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "urlbase": "/th?id=OHR.TempleApollo_ES-ES9355754058",
+      "copyright": "Templo de Apolo en Side, Antalya, Turquía (© ozgurdonmaz/Getty Images)",
+      "copyrightlink": "https://www.bing.com/search?q=Templo+de+Apolo+Antalya&form=hpcapt&filters=HpDate%3a%2220261208_2300%22",
+      "title": "El resplandor dorado de la historia",
+      "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261208_TempleApollo%22&FORM=HPQUIZ",
+      "wp": true,
+      "hsh": "c37714438e4b1e2ddb6b269c16610609",
+      "drk": 1,
+      "top": 1,
+      "bot": 1,
+      "hs": []
+    }
+  ],
+  "tooltips": {
+    "loading": "Cargando...",
+    "previous": "Imagen anterior",
+    "next": "Siguiente imagen",
+    "walle": "Esta imagen no está disponible para su descarga como fondo de pantalla.",
+    "walls": "Descarga la imagen. Solo se puede usar como papel tapiz."
+  }
+}
