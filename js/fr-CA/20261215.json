@@ -1,0 +1,28 @@
+{
+  "images": [
+    {
+      "startdate": "20261215",
+      "fullstartdate": "202612150500",
+      "enddate": "20261216",
+      "url": "/th?id=OHR.BlackForest_FR-CA7047805904_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "urlbase": "/th?id=OHR.BlackForest_FR-CA7047805904",
+      "copyright": "Marché de Noël dans les gorges de Ravenna, en Forêt-Noire, Allemagne (© Arnulf Hettrich/Getty Images)",
+      "copyrightlink": "https://www.bing.com/search?q=Gorges+Ravenna+March%C3%A9+No%C3%ABl&form=hpcapt&filters=HpDate%3a%2220261215_0500%22",
+      "title": "La Forêt-Noire illuminée",
+      "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261215_BlackForest%22&FORM=HPQUIZ",
+      "wp": true,
+      "hsh": "ee4b0ef4e2dbab60750e7e5794618b29",
+      "drk": 1,
+      "top": 1,
+      "bot": 1,
+      "hs": []
+    }
+  ],
+  "tooltips": {
+    "loading": "Chargement en cours...",
+    "previous": "Image précédente",
+    "next": "Image suivante",
+    "walle": "Cette image n’est pas disponible pour téléchargement en tant que papier peint.",
+    "walls": "Téléchargez cette image. L’utilisation de cette image est réservée à des fins de papier peint uniquement."
+  }
+}
