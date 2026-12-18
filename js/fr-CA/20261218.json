@@ -1,0 +1,28 @@
+{
+  "images": [
+    {
+      "startdate": "20261218",
+      "fullstartdate": "202612180500",
+      "enddate": "20261219",
+      "url": "/th?id=OHR.PortoVenere_FR-CA7879118905_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "urlbase": "/th?id=OHR.PortoVenere_FR-CA7879118905",
+      "copyright": "Porto Venere, La Spezia, Italie (© Sean Pavone/Getty Images)",
+      "copyrightlink": "https://www.bing.com/search?q=Porto+Venere+La+Spezia+Italie&form=hpcapt&filters=HpDate%3a%2220261218_0500%22",
+      "title": "La lueur de l'inspiration",
+      "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261218_PortoVenere%22&FORM=HPQUIZ",
+      "wp": true,
+      "hsh": "882fa338019fb9b00e20e444ee8a89cc",
+      "drk": 1,
+      "top": 1,
+      "bot": 1,
+      "hs": []
+    }
+  ],
+  "tooltips": {
+    "loading": "Chargement en cours...",
+    "previous": "Image précédente",
+    "next": "Image suivante",
+    "walle": "Cette image n’est pas disponible pour téléchargement en tant que papier peint.",
+    "walls": "Téléchargez cette image. L’utilisation de cette image est réservée à des fins de papier peint uniquement."
+  }
+}
