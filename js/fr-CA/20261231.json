@@ -1,0 +1,28 @@
+{
+  "images": [
+    {
+      "startdate": "20261231",
+      "fullstartdate": "202612310500",
+      "enddate": "20270101",
+      "url": "/th?id=OHR.LondonNYE_FR-CA4844778718_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "urlbase": "/th?id=OHR.LondonNYE_FR-CA4844778718",
+      "copyright": "Big Ben à minuit le soir du Nouvel An, Londres, Angleterre (© oversnap/Getty Images)",
+      "copyrightlink": "https://www.bing.com/search?q=R%C3%A9veillon+Nouvel+An&form=hpcapt&filters=HpDate%3a%2220261231_0500%22",
+      "title": "Bye-bye 2026 !",
+      "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261231_LondonNYE%22&FORM=HPQUIZ",
+      "wp": true,
+      "hsh": "0ebdfac50718ad14544a29a24d807780",
+      "drk": 1,
+      "top": 1,
+      "bot": 1,
+      "hs": []
+    }
+  ],
+  "tooltips": {
+    "loading": "Chargement en cours...",
+    "previous": "Image précédente",
+    "next": "Image suivante",
+    "walle": "Cette image n’est pas disponible pour téléchargement en tant que papier peint.",
+    "walls": "Téléchargez cette image. L’utilisation de cette image est réservée à des fins de papier peint uniquement."
+  }
+}
